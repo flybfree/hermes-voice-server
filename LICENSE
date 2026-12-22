@@ -86,3 +86,13 @@ is furnished to do so, subject to the following conditions:
    CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
    TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK
    OR THE USE OR OTHER DEALINGS IN THE WORK.
+
+Scope notice: This license applies only to original material that the copyright holder has authority to license. Third-party material, public-domain material, and previously granted licenses retain their applicable terms.
+
+---
+
+This project builds on and ships Docker images from Kokoro-FastAPI
+(https://github.com/remsky/Kokoro-FastAPI), licensed under Apache License 2.0,
+and the Kokoro-82M model (https://huggingface.co/hexgrad/Kokoro-82M), licensed
+under Apache License 2.0. Neither is redistributed as source in this repo;
+see their respective projects for their full license terms.

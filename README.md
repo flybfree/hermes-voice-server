@@ -102,3 +102,9 @@ Full built-in voice catalog: `curl http://<vm-ip>:8880/v1/audio/voices`
   multiple voices in one request -- see the
   [Kokoro-FastAPI README](https://github.com/remsky/Kokoro-FastAPI) for
   `[voice:...]` tags and `voice_aliases`.
+
+## License
+
+The [MITNC-1.0 (MIT + NO CLAUDE)](LICENSE) license (`LicenseRef-MITNC-1.0`) applies only to original copyrightable material that flybfree owns or has authority to license. Third-party material, public-domain material, existing third-party license terms, attribution notices, and previously granted rights remain unaffected.
+
+The upstream Kokoro-FastAPI and Kokoro-82M Apache-2.0 terms and notices are unchanged; see the upstream attribution in [LICENSE](LICENSE).
